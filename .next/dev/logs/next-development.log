@@ -1,0 +1,4 @@
+[00:00:02.288] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:02.571] Server  LOG      ✓ Ready in 1921ms
+[00:00:10.470] Server  LOG      ○ Compiling / ...
+[00:00:16.966] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
